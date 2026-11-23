@@ -69,13 +69,7 @@ Spotify-Chartdaten → CSV → PHP-ETL → Qualitätschecks → MySQL → API �
 
 Dabei zeigen wir insbesondere, wie aus vielen einzelnen Spotify-Genres gröbere Hauptgenres entstehen, wie die Monatswerte berechnet werden und welche Grenzen die Daten haben.
 
-**Noch einzufügen:** Das verlangte Foto des Marktstands als `docs/marktstand.jpg`.
-
-Sobald das Bild vorhanden ist, kann folgende Zeile aktiviert werden:
-
-```md
 ![Unser Marktstand](docs/marktstand.jpg)
-```
 
 ## 4. Installation und Ausführung
 
