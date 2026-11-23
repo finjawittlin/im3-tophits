@@ -478,6 +478,7 @@ im3-tophits/
 │   ├── story.js
 │   └── guide.js
 └── docs/
+    ├── marktstand.jpg
     └── screenshots/
 ```
 
@@ -526,7 +527,7 @@ Im Projekt haben wir besonders gelernt:
 | Hostpoint | Webhosting und MySQL | produktive Umgebung |
 | PhpStorm | Entwicklung und Deployment | im Projekt verwendet |
 | Git / GitHub | Versionsverwaltung und Zusammenarbeit | im Projekt verwendet |
-| Claude Code / KI-Unterstützung | Unterstützung bei Frontend, ETL, Qualitätschecks und Dokumentation | im Projekt verwendet |
+| ChatGPT (OpenAI) und Claude Code / KI-Unterstützung | Unterstützung bei Frontend, ETL, Qualitätschecks und Dokumentation | im Projekt verwendet |
 | IM3-Unterrichtsunterlagen | Anforderungen, ETL, Datenbank und Projektstruktur | Modulunterlagen HS26 |
 
 ## 13. Lizenz und Team
@@ -546,6 +547,11 @@ Aktuell liegt keine separate Open-Source-Lizenzdatei im Repository. Solange kein
 ### Team
 
 **Die Chartjägerinnen – IM3, HS26**
+
+- Nuria Brüslisauer
+- Sara Hutter
+- Finja Wittlin
+- Sara Guggisberg
 
 ---
 
